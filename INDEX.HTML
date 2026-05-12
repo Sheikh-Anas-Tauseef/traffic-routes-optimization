@@ -1,0 +1,93 @@
+ <!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Traffic Routes — Dijkstra & A*</title>
+<link rel="stylesheet" href="style.css">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/css/bootstrap.min.css" rel="stylesheet"
+    integrity="sha384-EVSTQN3/azprG1Anm3QDgpJLIm9Nao0Yz1ztcQTwFspd3yD65VohhpuuCOmLASjC" crossorigin="anonymous">
+</head>
+ <body>
+ <div class="container py-4">
+    <div class="text-center pb-2">
+      <h1>Traffic Routes Optimization</h1>
+    </div>
+
+    <div class="controls mb-3 p-3 border rounded">
+      <div class="row mb-3">
+        <div class="col">
+          <input id="gridLength" type="number" class="form-control" placeholder="Grid width (columns)">
+        </div>
+        <div class="col">
+          <input id="gridHeight" type="number" class="form-control" placeholder="Grid height (rows)">
+        </div>
+      </div>
+
+      <div class="row mb-3">
+        <div class="col">
+          <input id="sourceX" type="number" class="form-control" placeholder="Source X (col)">
+        </div>
+        <div class="col">
+          <input id="sourceY" type="number" class="form-control" placeholder="Source Y (row)">
+        </div>
+      </div>
+
+      <div class="row mb-2">
+        <div class="col">
+          <input id="destX" type="number" class="form-control" placeholder="Destination X (col)">
+        </div>
+        <div class="col">
+          <input id="destY" type="number" class="form-control" placeholder="Destination Y (row)">
+        </div>
+      </div>
+
+      <div class="d-flex justify-content-center gap-3 pt-3">
+        <button id="optimizeBtn" class="btn btn-outline-success">Optimize (run both)</button>
+        <button id="editBtn" class="btn btn-outline-danger" disabled>Edit / Reset</button>
+      </div>
+    </div>
+
+    <div>
+      <div class="panel pt-3">
+        <h5 class="alg-title text-center">Dijkstra's Algorithm</h5>
+        <div id="gridDijkstra" class="grid-display p-2 bg-white">
+          <p class="mb-1">xxxxxxxxxx</p>
+    <p class="mb-1">xxxxxxxxxx</p>
+    <p class="mb-1">xxxxxxxxxx</p>
+    <p class="mb-1">xxxxxxxxxx</p>
+    <p class="mb-1">xxxxxxxxxx</p>
+    <p class="mb-1">xxxxxxxxxx</p>
+    <p class="mb-1">xxxxxxxxxx</p>
+    <p class="mb-1">xxxxxxxxxx</p>
+    <p class="mb-1">xxxxxxxxxx</p>
+    <p class="">xxxxxxxxxx</p>
+        </div>
+        <div id="dijkstraInfo" class="legend pb-2"></div>
+      </div>
+
+      <div class="panel">
+        <h5 class="alg-title text-center">A* Algorithm</h5>
+        <div id="gridAstar" class="grid-display p-2 bg-white">
+          <p class="mb-1">xxxxxxxxxx</p>
+    <p class="mb-1">xxxxxxxxxx</p>
+    <p class="mb-1">xxxxxxxxxx</p>
+    <p class="mb-1">xxxxxxxxxx</p>
+    <p class="mb-1">xxxxxxxxxx</p>
+    <p class="mb-1">xxxxxxxxxx</p>
+    <p class="mb-1">xxxxxxxxxx</p>
+    <p class="mb-1">xxxxxxxxxx</p>
+    <p class="mb-1">xxxxxxxxxx</p>
+    <p class="mb-1">xxxxxxxxxx</p>
+        </div>
+        <div id="astarInfo" class="legend"></div>
+      </div>
+    </div>
+
+  </div>
+
+<script src="APP.JS"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.0.2/dist/js/bootstrap.bundle.min.js"
+    integrity="sha384-MrcW6ZMFYlzcLA8Nl+NtUVF0sA7MsXsP1UyJoMp4YLEuNSfAP+JcXn/tWtIaxVXM" crossorigin="anonymous"></script>
+</body>
+</html>
