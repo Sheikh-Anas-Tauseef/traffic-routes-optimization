@@ -1,4 +1,4 @@
-# 🚦 Traffic Routes Optimization
+# 🚦 Traffic Routes Optimization.
 
 A web-based pathfinding visualizer that compares **Dijkstra's Algorithm** and **A\* Algorithm** side by side on a weighted grid representing a traffic network. Built with vanilla HTML, CSS, and JavaScript — no frameworks, no dependencies beyond Bootstrap.
 
